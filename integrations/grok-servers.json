@@ -14,7 +14,8 @@
       "get_strongs_entry",
       "search_by_meaning",
       "search_original_word"
-    ]
+    ],
+    "token_env": "GREEK_HEBREW_WORD_STUDY_ACCESS_TOKEN"
   },
   "journal": {
     "url": "https://bible-journal.mcp.opzero.sh/mcp",

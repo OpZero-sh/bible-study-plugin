@@ -32,11 +32,6 @@
         "id": "scripture",
         "transport": "http",
         "url": "https://scripture-mcp.mcp.opzero.sh/mcp"
-      },
-      {
-        "id": "lexicon",
-        "transport": "http",
-        "url": "https://greek-hebrew-word-study.mcp.opzero.sh/mcp"
       }
     ]
   }

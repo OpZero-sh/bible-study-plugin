@@ -28,7 +28,7 @@ Preview a request locally with Python 3. The example script is not in this repos
 python3 ../plugins/tools/grok_example.py --dry-run 'Compare Psalm 23:4 in the BSB and KJV. Which words account for the difference?'
 ```
 
-For authenticated connections, obtain a current end-user OAuth access token for each named OpZero service in your application’s sign-in flow. Supply the unprefixed token in `BIBLE_JOURNAL_ACCESS_TOKEN`. Your application manages consent, refresh and storage. The example attaches each token only to its own MCP server.
+For authenticated connections, obtain a current end-user OAuth access token for each named OpZero service in your application’s sign-in flow. Supply each unprefixed token in its variable: `GREEK_HEBREW_WORD_STUDY_ACCESS_TOKEN` for Greek and Hebrew Word Study and `BIBLE_JOURNAL_ACCESS_TOKEN` for Bible Journal. Your application manages consent, refresh and storage. The example attaches each token only to its own MCP server.
 
 [Remote MCP tools in the xAI API](https://docs.x.ai/developers/tools/remote-mcp)
 
@@ -45,6 +45,7 @@ muse plugins approve bible-study
 For signed-in connections, merge the entries from [the settings fragment](integrations/muse-settings.json) into your existing `$XDG_CONFIG_HOME/muse/settings.json` (normally `~/.config/muse/settings.json`). Preserve the rest of your settings and use `schema_version: 1`. Start a fresh process and complete browser sign-in for each connection.
 
 ```sh
+muse mcp login greek-hebrew-word-study
 muse mcp login bible-journal
 ```
 

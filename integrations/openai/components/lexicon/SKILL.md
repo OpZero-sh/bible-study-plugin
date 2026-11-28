@@ -3,7 +3,7 @@ name: use-lexicon
 description: "Look up a biblical Greek or Hebrew word in Strong's dictionary by number, by original spelling or transliteration, or by English meaning. Use when someone asks what a Bible word means in the original language or which words an English word translates."
 ---
 
-Greek and Hebrew Word Study is public and read only. It serves Strong's dictionaries of 1890. G numbers are New Testament Greek. H numbers are Old Testament Hebrew and Aramaic.
+Greek and Hebrew Word Study is read only and needs a free OpZero account (OAuth sign-in). It serves Strong's dictionaries of 1890. G numbers are New Testament Greek. H numbers are Old Testament Hebrew and Aramaic.
 
 1. With a number, call get_strongs_entry with its prefix, for example G26 or H2617.
 2. With an original word or a transliteration, call search_original_word. Accents are ignored. Then read the entry that fits with get_strongs_entry.

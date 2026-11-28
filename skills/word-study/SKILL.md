@@ -5,7 +5,7 @@ description: "Look up a biblical Greek or Hebrew word in Strong's dictionary by 
 
 # Word study
 
-Look up entries in the Greek and Hebrew Word Study connector, which serves Strong's dictionaries of 1890. The connector is public, read only and needs no sign in.
+Look up entries in the Greek and Hebrew Word Study connector, which serves Strong's dictionaries of 1890. The connector is read only and needs a free OpZero account; the person signs in once when they connect it.
 
 The entry is a dictionary gloss. It is evidence for a reading, not the reading itself. Keep those two things apart in every answer.
 
