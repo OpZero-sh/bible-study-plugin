@@ -1,6 +1,10 @@
 {
   "schema_version": 1,
   "mcpServers": {
+    "greek-hebrew-word-study": {
+      "type": "streamable-http",
+      "url": "https://greek-hebrew-word-study.mcp.opzero.sh/mcp"
+    },
     "bible-journal": {
       "type": "streamable-http",
       "url": "https://bible-journal.mcp.opzero.sh/mcp"

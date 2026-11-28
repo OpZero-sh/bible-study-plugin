@@ -22,7 +22,7 @@ In Claude Code, run these commands in a session and reload plugins if prompted.
 /plugin install bible-study@opzero
 ```
 
-In Claude chat or Cowork, open the installed plugin’s Connectors tab. Connect Scripture Lookup and Greek and Hebrew Word Study for public research. Sign in to Bible Journal to use the reader with personal annotations.
+In Claude chat or Cowork, open the installed plugin’s Connectors tab. Connect Scripture Lookup for public research. Sign in with a free OpZero account to connect Greek and Hebrew Word Study, and to Bible Journal to use the reader with personal annotations.
 
 ## What is included
 
@@ -52,10 +52,10 @@ The plugin talks to three remote MCP servers run by OpZero. It contacts no other
 | Connector | Host | Sign in | What it receives |
 | --- | --- | --- | --- |
 | Scripture Lookup | `scripture-mcp.mcp.opzero.sh` | None | Verse references and search words |
-| Greek and Hebrew Word Study | `greek-hebrew-word-study.mcp.opzero.sh` | None | Strong’s numbers and search words |
+| Greek and Hebrew Word Study | `greek-hebrew-word-study.mcp.opzero.sh` | OpZero account (free) | Strong’s numbers and search words, and your OpZero user id and sign-in email on the token |
 | Bible Journal | `bible-journal.mcp.opzero.sh` | OpZero account | The passages you open and the highlights, notes, links and share links you choose to save |
 
-The two public services state that they do not store requests. Bible Journal stores what you save under your account until you delete it, and remembers the last chapter you opened for up to 90 days so the reader can reopen it. Nothing in the journal is public unless you create a share link for one item, and you can revoke that link later. Each service publishes its own privacy policy on its host.
+Scripture Lookup and Greek and Hebrew Word Study state that they do not store requests; Word Study uses your sign-in only to admit you and stores nothing per user. Bible Journal stores what you save under your account until you delete it, and remembers the last chapter you opened for up to 90 days so the reader can reopen it. Nothing in the journal is public unless you create a share link for one item, and you can revoke that link later. Each service publishes its own privacy policy on its host.
 
 The repository also holds settings files for other assistants. Claude does not run them, and nothing in the plugin calls them. The two helper scripts that use them are not in this repository. They live in the catalog repository, https://github.com/OpZero-sh/plugins, and do something only if you clone it and run them yourself.
 
